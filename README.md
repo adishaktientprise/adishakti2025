@@ -1,1 +1,3 @@
-# adishakti2025
+# Adi Shakti Enterprise Website
+
+Static site for GitHub Pages deployment.
